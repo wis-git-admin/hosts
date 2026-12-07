@@ -8,7 +8,7 @@
 # URL:https://raw.githubusercontent.com/wis-git-admin/hosts/master/wisbl
 #
 # ======================================================================
-
+#
 127.0.0.1 localhost
 127.0.0.1 localhost.localdomain
 127.0.0.1 local
